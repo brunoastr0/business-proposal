@@ -1,0 +1,59 @@
+{ \centering
+
+    % Logo section with decorative elements
+    \ifthenelse{\equal{\logocount}{2}}
+    {%
+        \begin{tabular}{m{0.35\textwidth}m{0.3\textwidth}m{0.35\textwidth}}
+            \centering\ifthenelse{\equal{\logoone}{}}{\phantom{logo}}{\includegraphics[width=0.4\textwidth]{\logoone}} &
+            \vspace{0.5cm}
+            \centering\fontsize{18}{20}{\bfseries\color{prop-primary}PROPOSTA TÉCNICA} &
+            \centering\ifthenelse{\equal{\logotwo}{}}{\phantom{logo}}{\includegraphics[width=0.4\textwidth]{\logotwo}}
+        \end{tabular}
+    }%
+    {%
+        \ifthenelse{\equal{\logocount}{1}}%
+        {%
+            \begin{tabular}{m{0.5\textwidth}}
+                \centering\ifthenelse{\equal{\logoone}{}}{\phantom{logo}}{\includegraphics[width=0.25\textwidth]{\logoone}} \\
+                \fontsize{18}{20}{\bfseries\color{prop-primary}PROPOSTA TÉCNICA E COMERCIAL}
+            \end{tabular}
+        }%
+        {%
+            \fontsize{18}{20}{\bfseries\color{prop-primary}PROPOSTA TÉCNICA E COMERCIAL}
+        }%
+    }%
+
+    \vskip 0.3cm
+    
+    % Decorative double line
+    \color{prop-primary}\hrule height 2pt
+    \color{prop-accent}\hrule height 0.5pt
+    \color{prop-primary}\hrule height 0.5pt
+    
+    \vskip 1cm
+    
+    % Title
+    \fontsize{22}{26}{\bfseries\color{prop-primary}\coursename}
+    \vskip 0.8cm
+    
+    % Client info box
+    \setlength{\fboxsep}{15pt}
+    \colorbox{prop-light}{%
+        \begin{tabular}{p{0.25\linewidth}p{0.65\linewidth}}
+            \textbf{\color{prop-primary}Cliente:} & \clientname \\[0.4em]
+            \textbf{\color{prop-primary}Local:} & \clientlocation \\[0.4em]
+            \textbf{\color{prop-primary}Proponente:} & \proponentname \\[0.4em]
+            \textbf{\color{prop-primary}Referência:} & \proposalref \\[0.4em]
+            \textbf{\color{prop-primary}Data:} & \proposaldate
+        \end{tabular}
+    }
+    
+    \vskip 1.5cm
+    
+    % Bottom decorative line
+    \color{prop-accent}\hrule height 1pt
+    \color{prop-primary}\hrule height 2pt
+    
+    \newpage
+
+}

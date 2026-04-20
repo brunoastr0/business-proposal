@@ -1,0 +1,201 @@
+This is LuaTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=luatex 2026.3.5)  5 MAR 2026 11:28
+ restricted system commands enabled.
+**business-proposal.tex
+(./business-proposal.tex (./setup/packages.tex
+! Undefined control sequence.
+l.1 \documentclass
+                [12pt]{article}
+? 
+! Interruption.
+<to be read again> 
+[
+l.1 \documentclass[
+                 12pt]{article}
+? 
+! Undefined control sequence.
+l.3 \usepackage
+             [utf8]{inputenc}
+? 
+! Undefined control sequence.
+l.4 \usepackage
+             [portuguese]{babel}
+? 
+! Undefined control sequence.
+l.5 \usepackage
+             {ifthen}
+? 
+! Undefined control sequence.
+l.6 \usepackage
+             {xstring}
+? 
+! Undefined control sequence.
+l.7 \usepackage
+             {sectsty}
+? 
+! Undefined control sequence.
+l.8 \sectionfont
+              {\fontsize{14}{15}\selectfont}
+? 
+! Undefined control sequence.
+l.8 \sectionfont{\fontsize
+                        {14}{15}\selectfont}
+? 
+! Undefined control sequence.
+l.8 \sectionfont{\fontsize{14}{15}\selectfont
+                                           }
+? 
+! Undefined control sequence.
+l.9 \subsectionfont
+                 {\fontsize{13}{15}\selectfont}
+? 
+! Undefined control sequence.
+l.9 \subsectionfont{\fontsize
+                           {13}{15}\selectfont}
+? 
+! Undefined control sequence.
+l.9 \subsectionfont{\fontsize{13}{15}\selectfont
+                                              }
+? 
+! Undefined control sequence.
+l.10 \usepackage
+              {titlesec}
+? 
+! Undefined control sequence.
+l.11 \usepackage
+              {tabularx}
+? 
+! Undefined control sequence.
+l.12 \usepackage
+              {array}
+? 
+! Undefined control sequence.
+l.13 \usepackage
+              [breaklinks]{hyperref}
+? 
+! Undefined control sequence.
+l.15 \usepackage
+              {url}
+? 
+! Undefined control sequence.
+l.16 \usepackage
+              {microtype}
+? 
+! Undefined control sequence.
+l.17 \usepackage
+              {titlepic}
+? 
+! Undefined control sequence.
+l.18 \usepackage
+              {tabto}
+? 
+! Undefined control sequence.
+l.19 \usepackage
+              {amsmath}
+? 
+! Undefined control sequence.
+l.20 \usepackage
+              {amsthm}
+? 
+! Undefined control sequence.
+l.21 \usepackage
+              {nccmath}
+? 
+! Undefined control sequence.
+l.22 \usepackage
+              {ragged2e}
+? 
+! Undefined control sequence.
+l.23 \usepackage
+              {balance}
+? 
+! Undefined control sequence.
+l.24 \usepackage
+              {lipsum}
+? 
+! Undefined control sequence.
+l.25 \usepackage
+              {lscape}
+? 
+! Undefined control sequence.
+l.26 \usepackage
+              {float}
+? 
+! Undefined control sequence.
+l.27 \usepackage
+              {graphicx}
+? 
+! Undefined control sequence.
+l.28 \usepackage
+              {mdframed}
+? 
+! Undefined control sequence.
+l.29 \usepackage
+              {caption}
+? 
+! Undefined control sequence.
+l.30 \usepackage
+              [T1]{fontenc}
+? 
+! Undefined control sequence.
+l.31 \usepackage
+              {pdflscape}
+? 
+! Undefined control sequence.
+l.32 \usepackage
+              {longtable}
+? 
+! Undefined control sequence.
+l.33 \usepackage
+              [table]{xcolor}
+? 
+! Undefined control sequence.
+l.34 \usepackage
+              {colortbl}
+? 
+! Undefined control sequence.
+l.35 \usepackage
+              {comment}
+? 
+! Undefined control sequence.
+l.36 \usepackage
+              {multicol}
+? 
+! Undefined control sequence.
+l.37 \usepackage
+              {tikz}
+? 
+! Undefined control sequence.
+l.38 \usepackage
+              {soul}
+? 
+! Undefined control sequence.
+l.39 \usepackage
+              {atbegshi}
+? 
+! Undefined control sequence.
+l.40 \usepackage
+              {etoolbox}
+? 
+! Undefined control sequence.
+l.41 \usepackage
+              {ctable}
+? 
+! Undefined control sequence.
+l.42 \usepackage
+              {eurosym}
+? 
+! Undefined control sequence.
+l.43 \usepackage
+              {amstext}
+? 
+! Undefined control sequence.
+l.44 \usepackage
+              {fancyhdr}
+? 
+! Undefined control sequence.
+l.45 \usepackage
+              {lastpage}
+? 
+! Undefined control sequence.
+l.46 \usepackage
+             
